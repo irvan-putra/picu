@@ -10,7 +10,6 @@ The code and documentation in this repository are AI-written. Irvan confirmed th
 
 ## Roadmap
 
-- [#1 Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/picu/issues/1)
 
 
 Built with AI assistance (Instinct, Alibaba Qwen and others). Not everything has been reviewed by Irvan.
